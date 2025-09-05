@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="5. tabuada"/>
+        <attribute name="authors" value="Lucas Ribeiro"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-09-05 12:22:34 "/>
+        <attribute name="created" value="THVjYXMgUmliZWlybztERVNLVE9QLVUxUEtHNkg7MjAyNS0wOS0wNTsiMTI6MDk6MTcgIjszNTE5"/>
+        <attribute name="edited" value="THVjYXMgUmliZWlybztERVNLVE9QLVUxUEtHNkg7MjAyNS0wOS0wNTsiMTI6MjI6MzQgIjsyOzM2MjI="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="Num" type="Integer" array="False" size=""/>
+            <declare name="i" type="Integer" array="False" size=""/>
+            <output expression="&quot;Manda um n&#250;mero que eu te mando a tabuada&quot;" newline="True"/>
+            <input variable="num"/>
+            <assign variable="i" expression="1"/>
+            <while expression="i&lt;=10">
+                <output expression="num &amp; &quot; x &quot; &amp; i &amp; &quot; = &quot; &amp; (num * i)" newline="True"/>
+                <assign variable="i" expression="i+1"/>
+            </while>
+        </body>
+    </function>
+</flowgorithm>

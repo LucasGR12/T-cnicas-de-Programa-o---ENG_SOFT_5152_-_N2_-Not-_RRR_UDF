@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="1. Soma"/>
+        <attribute name="authors" value="Lucas Ribeiro"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-09-04 11:31:32 "/>
+        <attribute name="created" value="THVjYXMgUmliZWlybztERVNLVE9QLVUxUEtHNkg7MjAyNS0wOS0wNDsiMTA6NDA6NDEgIjszNTA4"/>
+        <attribute name="edited" value="THVjYXMgUmliZWlybztERVNLVE9QLVUxUEtHNkg7MjAyNS0wOS0wNDsiMTE6MzE6MzIgIjsxOzM2MTc="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="N1" type="Real" array="False" size=""/>
+            <declare name="N2" type="Real" array="False" size=""/>
+            <input variable="N1"/>
+            <input variable="N2"/>
+            <declare name="Soma" type="Integer" array="False" size=""/>
+            <assign variable="Soma" expression="N1+N2"/>
+            <output expression="&quot;A soma dos dois numeros &#233;&quot;&amp;soma" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

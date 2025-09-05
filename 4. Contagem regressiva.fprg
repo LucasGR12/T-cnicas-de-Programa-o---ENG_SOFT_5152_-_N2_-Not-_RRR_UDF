@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="1. Soma"/>
+        <attribute name="authors" value="Lucas Ribeiro"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-09-04 11:46:19 "/>
+        <attribute name="created" value="THVjYXMgUmliZWlybztERVNLVE9QLVUxUEtHNkg7MjAyNS0wOS0wNDsiMTA6NDA6NDEgIjszNTA4"/>
+        <attribute name="edited" value="THVjYXMgUmliZWlybztERVNLVE9QLVUxUEtHNkg7MjAyNS0wOS0wNDsiMTE6NDY6MTkgIjs0OzM2MzE="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="N1" type="Integer" array="False" size=""/>
+            <input variable="N1"/>
+            <declare name="Contagem" type="Integer" array="False" size=""/>
+            <for variable="contagem" start="10" end="0" direction="dec" step="1">
+                <output expression="&quot;&quot;&amp;contagem" newline="True"/>
+            </for>
+        </body>
+    </function>
+</flowgorithm>
